@@ -35,7 +35,7 @@ $ npx pam-test --reporter=verbose
   describe('Pam e os pets')
     ✔ SatoshiPet sobrevive a mais um dia sem morrer de fome (16ms)
     ✔ Pilinha mora no notch sem pagar aluguel (9ms)
-    ✔ Save Point salva o progresso (e o foco) (30ms)
+    ✔ Trilhas de Floripa não se perde no mapa (30ms)
   describe('Pam: Autista + TDAH')
     ✔ hiperfoco ativado com sucesso (∞ms)
     ✔ abre 37 abas e lembra de todas (5ms)
@@ -106,38 +106,24 @@ Bichinho em pixel art que flutua na tela (ou no terminal) e muda de humor com o 
 <img src="./assets/projetos/satoshipet-site-desktop.png" alt="SatoshiPet no desktop" width="100%"/><br/><a href="https://pamteech.github.io/satoshipet/">Ver demo</a>
 </td>
 <td width="50%" valign="top">
-<h3>🎮 Save Point</h3>
-App de foco em estilo videogame para Mac e celular: cada tarefa é uma fase, cada pausa é um checkpoint.<br/><br/>
-<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/> <img src="https://img.shields.io/badge/SwiftUI-0D0B1E?style=flat-square&logo=swift&logoColor=39FF88" alt="SwiftUI"/> <img src="https://img.shields.io/badge/AppKit-A855F7?style=flat-square&labelColor=0D0B1E" alt="AppKit"/> <img src="https://img.shields.io/badge/status-em%20construção-22D3EE?style=flat-square&labelColor=0D0B1E" alt="em construção"/><br/><br/>
-<img src="./assets/projetos/save-point-mac.png" alt="Save Point no Mac" width="100%"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <h3>🗺️ Trilhas de Floripa</h3>
 Jogo das trilhas de Florianópolis (Trilhas de Floripa / Trails Tai), com o mapa da ilha e fases baseadas nas trilhas.<br/><br/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/Canvas-A855F7?style=flat-square&labelColor=0D0B1E" alt="Canvas"/> <img src="https://img.shields.io/badge/SwiftUI-0D0B1E?style=flat-square&logo=swift&logoColor=39FF88" alt="SwiftUI"/> <img src="https://img.shields.io/badge/status-em%20construção-22D3EE?style=flat-square&labelColor=0D0B1E" alt="em construção"/><br/><br/>
 <img src="./assets/projetos/trilhas-de-floripa-mapa.png" alt="Mapa de Trilhas de Floripa" width="100%"/>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>💵 Lastro</h3>
 PWA para guardar em dólar digital (USDC) e investir na carteira Mundo (BDR) via Pix a partir de R$ 10; no MVP, todos os parceiros são simulados.<br/><br/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/> <img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/status-em%20construção-22D3EE?style=flat-square&labelColor=0D0B1E" alt="em construção"/><br/><br/>
 <p align="center"><img src="./assets/projetos/lastro-saldo.png" alt="Tela de saldo do Lastro" width="240"/></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🏹 Clã da Presa</h3>
 Jogo mobile de caçadores de recompensa da Borda Seca (caçar, quebrar couraça e levar material à forja), com servidor de salas para jogar online.<br/><br/>
 <img src="https://img.shields.io/badge/Godot%204.7-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="Godot 4.7"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/> <img src="https://img.shields.io/badge/status-em%20construção-22D3EE?style=flat-square&labelColor=0D0B1E" alt="em construção"/><br/><br/>
 <img src="./assets/projetos/cla-da-presa-menu.png" alt="Menu de Clã da Presa" width="100%"/>
-</td>
-<td width="50%" valign="top">
-<h3>🌤️ Day Care</h3>
-Conceito visual de um app para montar um roteiro de pausa no dia (descoberta, reserva e pagamento), só com imagens e dados fictícios.<br/><br/>
-<img src="https://img.shields.io/badge/Design-A855F7?style=flat-square&labelColor=0D0B1E" alt="Design"/> <img src="https://img.shields.io/badge/status-em%20construção-22D3EE?style=flat-square&labelColor=0D0B1E" alt="em construção"/><br/><br/>
-<img src="./assets/projetos/day-care-descoberta.jpg" alt="Conceito visual de descoberta do Day Care" width="100%"/>
 </td>
 </tr>
 <tr>
@@ -177,7 +163,7 @@ App pessoal de preparação para provas de corrida fitness híbrida no formato 8
 ## 📊 Placar
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pamteech&show_icons=true&hide_border=true&bg_color=0D0B1E&title_color=A855F7&icon_color=39FF88&text_color=E5E7EB&locale=pt-br" />
+  <img height="165" src="https://raw.githubusercontent.com/pamteech/pamteech/output/stats.svg" alt="Estatísticas públicas de Pam Teech e principais linguagens"/>
   <img height="165" src="https://streak-stats.demolab.com?user=pamteech&hide_border=true&background=0D0B1E&ring=A855F7&fire=39FF88&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=8B85B8&stroke=2A2550&locale=pt_br" />
 </p>
 
