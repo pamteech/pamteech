@@ -1,10 +1,19 @@
-name: Cobrinha de contribuições
+name: Cobrinha de contribuições e estatísticas
 
 on:
   schedule:
     # Todo dia às 03:15 no horário de Brasília (06:15 UTC).
     - cron: "15 6 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/render-stats.py
+      - .github/workflows/snake.yml
+
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -14,6 +23,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Baixar o gerador de estatísticas
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: Gerar a cobrinha
         uses: Platane/snk@v3
         with:
@@ -43,6 +57,11 @@ jobs:
               dest.write_text(t, encoding="utf-8")
               print("fundo aplicado:", dest, bg, "bytes", dest.stat().st_size)
           PY
+
+      - name: Gerar o card de estatísticas públicas
+        run: python3 .github/scripts/render-stats.py dist-pub/stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
